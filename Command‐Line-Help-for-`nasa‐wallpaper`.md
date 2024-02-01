@@ -1,4 +1,3 @@
-# Command-Line Help for `nasa-wallpaper`
 `nasa-wallpaper` is a shell program which allows users to change the desktop wallpaper with NASA photographs. If there are more than one photo with the given options, it will choose a random one.
 
 **Usage**: `nasa-wallpaper [COMMAND]`
