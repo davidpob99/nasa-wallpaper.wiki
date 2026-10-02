@@ -15,7 +15,7 @@
 
 ## Commands
 
-### Get the [APOD (Astronomical Picture of the Day)](https://apod.nasa.gov/apod/)
+### Get the [APOD (Astronomical Picture of the Day)](https://science.nasa.gov/apod/)
 
 **Usage**: `nasa-wallpaper {apod|--apod|-a} [OPTIONS]`
 
