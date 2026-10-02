@@ -21,7 +21,7 @@
 
 **Options**:
   - `-d`, `--date <DATE>`:    Download the APOD from other date than today
-  - `-k`, `--key <API_KEY>`:  Change the demo API key. You can get one in https://api.nasa.gov/
+  - `-k`, `--key <API_KEY>`:  DEPRECATED. No key needed in new NASA APOD API
   - `-l`, `--low`:            Use the low definition image. It is faster than the HD photo
   - `-h`, `--help`:           Print help
 
